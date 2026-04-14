@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blooming Women Circle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>🌸 Blooming Women Circle</h1>
+    <p>Empowering Women, Building Confidence, Breaking Barriers</p>
+  </header>
+
+  <section>
+    <h2>🌿 Our Vision</h2>
+    <p>To create a world where every woman feels empowered, confident, and free to pursue her dreams.</p>
+  </section>
+
+  <section>
+    <h2>🌸 About Us</h2>
+    <p>
+      Blooming Women Circle is a community for women to learn, grow, and support each other.
+      We help women build confidence and skills for a better future.
+    </p>
+  </section>
+
+  <section>
+    <h2>🌼 What We Do</h2>
+    <ul>
+      <li>✔ Women empowerment</li>
+      <li>✔ Skill development</li>
+      <li>✔ Motivation</li>
+      <li>✔ Community support</li>
+    </ul>
+  </section>
+
+  <!-- 🔗 BUTTON LINKS -->
+  <section>
+    <h2>📞 Connect With Us</h2>
+
+    <div class="buttons">
+
+      <a class="btn" href="https://chat.whatsapp.com/Glw9MdYoChi1hLjurAghxU" target="_blank">
+        💬 WhatsApp
+      </a>
+
+      <a class="btn" href="https://www.instagram.com/bloomingwomencircle_?igsh=MXRneGV4Znp5c2Z4MQ==" target="_blank">
+        📸 Instagram
+      </a>
+
+      <a class="btn" href="mailto:bloomingwomencircle@gmail.com">
+        📧 Email
+      </a>
+
+      <a class="btn" href="https://www.linkedin.com/in/blooming-women-circle-4a42213bb?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+        💼 LinkedIn
+      </a>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Blooming Women Circle</p>
+  </footer>
+
+</body>
+</html>
